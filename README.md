@@ -4,15 +4,15 @@ An end-to-end Data Science project exploring the Netflix catalogue, uncovering c
 
 ## Dashboard Preview
 
-![Dashboard overview](Screenshots/01_dashboard_overview.png)
+![Dashboard Overview](01_dashboard_overview.png)
 
-![Country and category analysis](Screenshots/02_country_and_category_analysis.png)
+![Country and Category Analysis](02_country_and_category_analysis.png)
 
-![Business insights and recommender](Screenshots/03_business_insights_and_recommender.png)
+![Business Insights and Recommender](03_business_insights_and_recommender.png)
 
-![Filtered catalogue and download](Screenshots/04_filtered_catalogue_and_download.png)
+![Filtered Catalogue and Download](04_filtered_catalogue_and_download.png)
 
-![Recommendation example](Screenshots/05_recommendation_results_ganglands.png)
+![Recommendation Example](05_recommendation_results_ganglands.png)
 
 ## Features
 - Data preprocessing and data-quality checks
