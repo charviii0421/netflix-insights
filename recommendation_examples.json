@@ -1,0 +1,107 @@
+[
+  {
+    "input_title": "Ganglands",
+    "recommendations": [
+      {
+        "title": "Sentinelle",
+        "type": "Movie",
+        "similarity_score": 0.7586,
+        "categories": "Action & Adventure, Dramas, International Movies"
+      },
+      {
+        "title": "Lupin",
+        "type": "Tv Show",
+        "similarity_score": 0.7297,
+        "categories": "Crime TV Shows, International TV Shows, TV Action & Adventure"
+      },
+      {
+        "title": "Crime Time",
+        "type": "Tv Show",
+        "similarity_score": 0.7297,
+        "categories": "Crime TV Shows, International TV Shows, TV Action & Adventure"
+      },
+      {
+        "title": "Earth and Blood",
+        "type": "Movie",
+        "similarity_score": 0.6878,
+        "categories": "Dramas, International Movies, Thrillers"
+      },
+      {
+        "title": "Taken",
+        "type": "Tv Show",
+        "similarity_score": 0.6769,
+        "categories": "Crime TV Shows, TV Action & Adventure, TV Thrillers"
+      }
+    ]
+  },
+  {
+    "input_title": "Sankofa",
+    "recommendations": [
+      {
+        "title": "Residue",
+        "type": "Movie",
+        "similarity_score": 0.5503,
+        "categories": "Dramas, Independent Movies"
+      },
+      {
+        "title": "Lady-Like",
+        "type": "Movie",
+        "similarity_score": 0.3169,
+        "categories": "Comedies, Independent Movies"
+      },
+      {
+        "title": "Adhugo",
+        "type": "Movie",
+        "similarity_score": 0.2809,
+        "categories": "Comedies, Independent Movies, International Movies"
+      },
+      {
+        "title": "The Darkest Dawn",
+        "type": "Movie",
+        "similarity_score": 0.2618,
+        "categories": "Action & Adventure, Independent Movies, International Movies"
+      },
+      {
+        "title": "Yeh Hai Bakrapur",
+        "type": "Movie",
+        "similarity_score": 0.2552,
+        "categories": "Comedies, Dramas, Independent Movies"
+      }
+    ]
+  },
+  {
+    "input_title": "Midnight Mass",
+    "recommendations": [
+      {
+        "title": "The Haunting of Hill House",
+        "type": "Tv Show",
+        "similarity_score": 0.7279,
+        "categories": "TV Dramas, TV Horror, TV Mysteries"
+      },
+      {
+        "title": "Brand New Cherry Flavor",
+        "type": "Tv Show",
+        "similarity_score": 0.7279,
+        "categories": "TV Dramas, TV Horror, TV Mysteries"
+      },
+      {
+        "title": "The Originals",
+        "type": "Tv Show",
+        "similarity_score": 0.7279,
+        "categories": "TV Dramas, TV Horror, TV Mysteries"
+      },
+      {
+        "title": "Ratched",
+        "type": "Tv Show",
+        "similarity_score": 0.7279,
+        "categories": "TV Dramas, TV Horror, TV Mysteries"
+      },
+      {
+        "title": "The Haunting of Bly Manor",
+        "type": "Tv Show",
+        "similarity_score": 0.7279,
+        "categories": "TV Dramas, TV Horror, TV Mysteries"
+      }
+    ]
+  }
+]

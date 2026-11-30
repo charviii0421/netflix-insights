@@ -1,0 +1,16 @@
+input_title,rank,recommended_title,type,categories,similarity_score
+Ganglands,1,Sentinelle,Movie,"Action & Adventure, Dramas, International Movies",0.7586
+Ganglands,2,Lupin,TV Show,"Crime TV Shows, International TV Shows, TV Action & Adventure",0.7297
+Ganglands,3,Crime Time,TV Show,"Crime TV Shows, International TV Shows, TV Action & Adventure",0.7297
+Ganglands,4,Earth and Blood,Movie,"Dramas, International Movies, Thrillers",0.6878
+Ganglands,5,Taken,TV Show,"Crime TV Shows, TV Action & Adventure, TV Thrillers",0.6769
+Sankofa,1,Residue,Movie,"Dramas, Independent Movies",0.5503
+Sankofa,2,Lady-Like,Movie,"Comedies, Independent Movies",0.3169
+Sankofa,3,Adhugo,Movie,"Comedies, Independent Movies, International Movies",0.2809
+Sankofa,4,The Darkest Dawn,Movie,"Action & Adventure, Independent Movies, International Movies",0.2618
+Sankofa,5,Yeh Hai Bakrapur,Movie,"Comedies, Dramas, Independent Movies",0.2552
+Midnight Mass,1,The Haunting of Hill House,TV Show,"TV Dramas, TV Horror, TV Mysteries",0.7279
+Midnight Mass,2,Brand New Cherry Flavor,TV Show,"TV Dramas, TV Horror, TV Mysteries",0.7279
+Midnight Mass,3,The Originals,TV Show,"TV Dramas, TV Horror, TV Mysteries",0.7279
+Midnight Mass,4,Ratched,TV Show,"TV Dramas, TV Horror, TV Mysteries",0.7279
+Midnight Mass,5,The Haunting of Bly Manor,TV Show,"TV Dramas, TV Horror, TV Mysteries",0.7279

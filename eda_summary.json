@@ -1,0 +1,43 @@
+{
+  "total_titles": 8790,
+  "content_type_counts": {
+    "Movie": 6126,
+    "Tv Show": 2664
+  },
+  "top_countries": {
+    "United States": 3240,
+    "India": 1057,
+    "United Kingdom": 638,
+    "Pakistan": 421,
+    "Not Given": 287,
+    "Canada": 271,
+    "Japan": 259,
+    "South Korea": 214,
+    "France": 213,
+    "Spain": 182
+  },
+  "top_categories": {
+    "International Movies": 2752,
+    "Dramas": 2426,
+    "Comedies": 1674,
+    "International TV Shows": 1349,
+    "Documentaries": 869,
+    "Action & Adventure": 859,
+    "TV Dramas": 762,
+    "Independent Movies": 756,
+    "Children & Family Movies": 641,
+    "Romantic Movies": 616
+  },
+  "most_common_release_years": {
+    "2018": 1146,
+    "2019": 1030,
+    "2017": 1030,
+    "2020": 953,
+    "2016": 901,
+    "2021": 592,
+    "2015": 555,
+    "2014": 352,
+    "2013": 286,
+    "2012": 236
+  }
+}

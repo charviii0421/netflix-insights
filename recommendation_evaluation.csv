@@ -1,0 +1,6 @@
+Input Title,Recommendations Evaluated,Mean Cosine Similarity,Mean Genre Jaccard Overlap,Unique Recommended Titles,Unique Recommendation Ratio
+Ganglands,5,0.7165,0.5,5,1.0
+Stranger Things,5,0.9783,0.8,5,1.0
+The Queen's Gambit,5,1.0,1.0,5,1.0
+Breaking Bad,5,1.0,1.0,5,1.0
+The Witcher,5,0.9598,0.7333,5,1.0

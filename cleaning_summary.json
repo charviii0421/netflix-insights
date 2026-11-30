@@ -1,0 +1,33 @@
+{
+  "raw_rows": 8790,
+  "clean_rows": 8790,
+  "duplicate_rows_removed": 0,
+  "missing_values_before_cleaning": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 0,
+    "country": 0,
+    "date_added": 0,
+    "release_year": 0,
+    "rating": 0,
+    "duration": 0,
+    "listed_in": 0
+  },
+  "missing_values_after_cleaning": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 0,
+    "country": 0,
+    "date_added": 0,
+    "release_year": 0,
+    "rating": 0,
+    "duration": 0,
+    "listed_in": 0
+  },
+  "movies": 6126,
+  "tv_shows": 2664,
+  "release_year_min": 1925,
+  "release_year_max": 2021
+}
